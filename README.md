@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="Docs/Images/header.png" width="100%" alt="RTL8814Native: native Wi-Fi driver for RTL8814AU USB adapters. Tosh, the DrogaBox capybara, watches Kext the ovenbird parachute a box next to a router">
+</p>
+
 # RTL8814Native
 
 A native macOS driver for Realtek RTL8814AU (4x4 802.11ac) USB Wi-Fi adapters on macOS 26 (Tahoe), with AWDL implemented in software so that AirDrop can run on a radio Apple never shipped.
