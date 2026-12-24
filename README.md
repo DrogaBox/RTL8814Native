@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Docs/Images/header.png" width="100%" alt="RTL8814Native: Wi-Fi driver for USB adapters, with AirDrop. Tosh, the DrogaBox capybara, watches Kext the ovenbird parachute a box next to a router">
+  <img src="Docs/Images/header.png" width="100%" alt="RTL8814Native: native Wi-Fi driver for RTL8814AU USB adapters. Tosh, the DrogaBox capybara, watches Kext the ovenbird parachute a box next to a router">
 </p>
 
 # RTL8814Native
